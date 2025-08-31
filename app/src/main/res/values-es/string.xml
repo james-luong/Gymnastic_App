@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aplicación de Gimnasia</string>
+    <string name="app_title">Aplicación de Gimnasia</string>
+    <string name="score">Puntuación: %d</string>
+    <string name="element">Elemento: %d</string>
+    <string name="perform_button">Realizar</string>
+    <string name="deduction_button">Deducción</string>
+    <string name="reset_button">Reiniciar</string>
+    <string name="routine_complete">¡Rutina Completada!</string>
+</resources>

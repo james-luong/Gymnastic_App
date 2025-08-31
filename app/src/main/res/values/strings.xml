@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gymnastics App</string>
+    <string name="app_title">Gymnastics App</string>
+    <string name="score">Score: %d</string>
+    <string name="element">Element: %d</string>
+    <string name="perform_button">Perform</string>
+    <string name="deduction_button">Deduction</string>
+    <string name="reset_button">Reset</string>
+    <string name="routine_complete">Routine Complete!</string>
+</resources>
